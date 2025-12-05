@@ -1,0 +1,114 @@
+/* ==== Contenedores principales ==== */
+.add-friend-container,
+.friends-list-container {
+  width: 90%;
+  max-width: 700px;
+  margin: 0 auto 40px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(10px);
+  padding: 25px 30px;
+  border-radius: 20px;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.25);
+  color: #fff;
+  font-family: "Inter", sans-serif;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+/* Título */
+.add-friend-container h2,
+.friends-list-container h2 {
+  margin-bottom: 18px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  font-size: 1.4rem;
+  color: #e8ecff;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* ==== Input de búsqueda ==== */
+.add-friend-container input[type="text"] {
+  width: 70%;
+  padding: 12px 16px;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+  background: rgba(255, 255, 255, 0.15);
+  color: #fff;
+  transition: background 0.2s;
+}
+
+.add-friend-container input[type="text"]::placeholder {
+  color: #c9d4ff;
+}
+
+.add-friend-container input[type="text"]:focus {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+/* ==== Botones ==== */
+button {
+  padding: 10px 20px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #5ea2ff, #719bff);
+  border: none;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+  margin-left: 10px;
+}
+
+button:hover {
+  opacity: 0.9;
+  transform: scale(1.03);
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+/* ==== Lista de resultados ==== */
+.add-friend-container ul,
+.friends-list-container ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.add-friend-container li,
+.friends-list-container li {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  padding: 14px 18px;
+  margin-bottom: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Nombre del amigo */
+.add-friend-container li span,
+.friends-list-container li {
+  color: #f0f4ff;
+  font-size: 1.05rem;
+  font-weight: 500;
+}
+
+/* Asegurar flex correcto en items con formulario */
+.add-friend-container li form {
+  margin: 0;
+}
+
+/* Mejor separación entre bloques */
+.add-friend-container {
+  margin-top: 20px;
+}
+
+.friends-list-container {
+  margin-bottom: 60px;
+}

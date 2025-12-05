@@ -1,0 +1,77 @@
+/* ==== Contenedor principal ==== */
+h1 {
+  text-align: center;
+  color: #e8ecff;
+  font-family: "Inter", sans-serif;
+  font-size: 2rem;
+  margin-top: 40px;
+  margin-bottom: 25px;
+  letter-spacing: 0.5px;
+}
+
+form {
+  width: 90%;
+  max-width: 700px;
+  margin: 0 auto;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(10px);
+  padding: 25px 30px;
+  border-radius: 20px;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.25);
+  color: #fff;
+  font-family: "Inter", sans-serif;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+/* ==== Etiqueta ==== */
+label {
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: #dce4ff;
+}
+
+/* ==== Área de texto ==== */
+textarea {
+  width: 100%;
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff;
+  padding: 14px 16px;
+  border-radius: 14px;
+  border: none;
+  outline: none;
+  resize: vertical;
+  font-size: 1rem;
+  font-family: "Inter", sans-serif;
+  transition: background 0.2s;
+}
+
+textarea::placeholder {
+  color: #c9d4ff;
+}
+
+textarea:focus {
+  background: rgba(255, 255, 255, 0.22);
+}
+
+/* ==== Botón ==== */
+button {
+  margin-top: 15px;
+  padding: 12px 26px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #5ea2ff, #719bff);
+  border: none;
+  color: #fff;
+  font-weight: 600;
+  font-size: 1.05rem;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+button:hover {
+  opacity: 0.9;
+  transform: scale(1.03);
+}
+
+button:active {
+  transform: scale(0.97);
+}

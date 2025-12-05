@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Mini SNS</title>
+    <link rel="stylesheet" href="css/global.css" />
+    <link rel="stylesheet" href="css/index.css" />
+  </head>
+  <body>
+    <h1>Mini SNS Project</h1>
+    <p>Welcome to your first social media playground — created by you!</p>
+
+    <div class="login-container">
+      <h1>Login</h1>
+      <form method="post" action="/login">
+        <label for="username">username:</label><br />
+        <input
+          type="text"
+          name="username"
+          placeholder="Enter username"
+          required
+        />
+        <label for="password">password:</label><br />
+        <input
+          type="password"
+          name="password"
+          placeholder="Enter password"
+          required
+        />
+        <button type="submit">Login</button>
+      </form>
+    </div>
+
+    <h2>Go to:</h2>
+    <ul>
+      <li><a href="/write">✍️ Write a Post</a></li>
+      <li><a href="/posts">📋 View Posts</a></li>
+    </ul>
+  </body>
+</html>

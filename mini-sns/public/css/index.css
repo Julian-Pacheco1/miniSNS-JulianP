@@ -1,0 +1,204 @@
+/* ==== Título principal ==== */
+h1 {
+  text-align: center;
+  color: #eef2ff;
+  font-family: "Inter", sans-serif;
+  font-size: 2.8rem;
+  margin-top: 60px;
+  margin-bottom: 8px;
+  letter-spacing: 1px;
+
+  animation: fadeDown 0.8s ease forwards;
+}
+
+label {
+  color: beige;
+}
+
+p {
+  text-align: center;
+  color: #cfd8ff;
+  font-size: 1.2rem;
+  margin-bottom: 40px;
+  font-family: "Inter", sans-serif;
+
+  animation: fadeDown 1.1s ease forwards;
+}
+
+/* ====== Login Container ====== */
+.login-container {
+  width: 90%;
+  max-width: 420px;
+  margin: 0 auto;
+  padding: 30px 35px;
+
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  border-radius: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+
+  box-shadow: 0 0 40px rgba(0, 0, 0, 0.28);
+
+  font-family: "Inter", sans-serif;
+  animation: fadeUp 0.9s ease forwards;
+}
+
+.login-container h1 {
+  margin: 0 0 20px;
+  text-align: center;
+  color: #e8ecff;
+  font-size: 1.8rem;
+}
+
+/* ==== Inputs ==== */
+input {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 18px;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+  font-size: 1rem;
+  transition: background 0.2s;
+}
+
+input::placeholder {
+  color: #d1dbff;
+}
+
+input:focus {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+/* ==== Botón Login ==== */
+button {
+  width: 100%;
+  padding: 12px 18px;
+  border-radius: 14px;
+
+  background: linear-gradient(135deg, #5ea2ff, #719bff);
+  border: none;
+  color: white;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+
+  transition: 0.25s ease;
+  margin-bottom: 15px;
+}
+
+button:hover {
+  transform: translateY(-2px) scale(1.02);
+  opacity: 0.93;
+}
+
+button:active {
+  transform: scale(0.97);
+}
+
+/* ==== Botón Register ==== */
+#register {
+  display: inline-block;
+  width: 100%;
+  text-align: center;
+
+  padding: 12px 18px;
+
+  background: linear-gradient(135deg, #ff7ebe, #ff588d);
+  color: white;
+  border-radius: 14px;
+
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1rem;
+
+  transition: 0.25s;
+}
+
+#register:hover {
+  transform: translateY(-2px) scale(1.02);
+  opacity: 0.95;
+}
+
+/* ====== Links cuando el usuario está logueado ====== */
+h2 {
+  text-align: center;
+  color: #e8ecff;
+  font-family: "Inter", sans-serif;
+  margin-top: 40px;
+  margin-bottom: 15px;
+  font-size: 1.6rem;
+
+  animation: fadeDown 1s ease forwards;
+}
+
+/* ===== Lista de navegación ===== */
+
+ul {
+  list-style: none;
+  padding: 0;
+  width: 90%;
+  max-width: 450px;
+  margin: 20px auto 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* Cada ítem como tarjeta */
+ul li a {
+  display: block;
+  padding: 15px 20px;
+  border-radius: 18px;
+
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+
+  color: #e8ecff;
+  font-family: "Inter", sans-serif;
+  font-size: 1.25rem;
+  font-weight: 600;
+  text-decoration: none;
+
+  box-shadow: 0px 0px 18px rgba(0, 0, 0, 0.25);
+  transition: 0.25s ease;
+}
+
+/* Hover precioso */
+ul li a:hover {
+  transform: translateY(-3px) scale(1.02);
+  background: rgba(255, 255, 255, 0.15);
+  box-shadow: 0px 0px 25px rgba(140, 172, 255, 0.35);
+}
+
+/* Click suave */
+ul li a:active {
+  transform: scale(0.97);
+}
+
+/* ==== Animaciones ==== */
+@keyframes fadeDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
